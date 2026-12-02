@@ -364,8 +364,8 @@
       "low": 850.51,
       "high": 1475.25,
       "swing": {
-        "high": 1292.65,
-        "highDate": "2026-08-19",
+        "high": 1475.25,
+        "highDate": "2026-11-16",
         "low": 1131.21,
         "lowDate": "2026-10-08"
       }
@@ -501,7 +501,7 @@
       }
     },
     "COHR": {
-      "low": 156.28,
+      "low": 158.21,
       "high": 440.0,
       "swing": {
         "high": 341.76,
@@ -731,7 +731,7 @@
       }
     }
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "updated_count": 73,
   "source": "twelvedata-52week+swing"
 }
