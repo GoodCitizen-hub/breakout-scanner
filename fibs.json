@@ -116,8 +116,8 @@
       "swing": {
         "high": 406.88,
         "highDate": "2026-10-28",
-        "low": 334.75,
-        "lowDate": "2026-10-20"
+        "low": 301.28,
+        "lowDate": "2026-11-17"
       }
     },
     "NET": {
@@ -444,8 +444,8 @@
       "low": 844.06,
       "high": 1123.67,
       "swing": {
-        "high": 978.7,
-        "highDate": "2026-08-19",
+        "high": 1123.67,
+        "highDate": "2026-11-17",
         "low": 883.1,
         "lowDate": "2026-09-25"
       }
@@ -481,7 +481,7 @@
       }
     },
     "RKLB": {
-      "low": 39.98,
+      "low": 40.42,
       "high": 151.0,
       "swing": {
         "high": 68.26,
@@ -731,7 +731,7 @@
       }
     }
   },
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "updated_count": 73,
   "source": "twelvedata-52week+swing"
 }
