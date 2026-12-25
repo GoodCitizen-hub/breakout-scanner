@@ -112,7 +112,7 @@
     },
     "PANW": {
       "low": 139.57,
-      "high": 506.83,
+      "high": 506.91,
       "swing": {
         "high": 406.88,
         "highDate": "2026-10-28",
@@ -242,7 +242,7 @@
     },
     "SHOP": {
       "low": 94.0,
-      "high": 184.53,
+      "high": 184.5,
       "swing": {
         "high": 180.88,
         "highDate": "2026-10-12",
@@ -352,7 +352,7 @@
     },
     "V": {
       "low": 293.89,
-      "high": 447.39,
+      "high": 447.54,
       "swing": {
         "high": 442.23,
         "highDate": "2026-11-05",
@@ -532,7 +532,7 @@
     },
     "ANET": {
       "low": 115.42,
-      "high": 236.17,
+      "high": 236.23,
       "swing": {
         "high": 212.16,
         "highDate": "2026-11-13",
@@ -731,7 +731,7 @@
       }
     }
   },
-  "updated": "2026-12-24",
-  "updated_count": 71,
+  "updated": "2026-12-25",
+  "updated_count": 73,
   "source": "twelvedata-52week+swing"
 }
